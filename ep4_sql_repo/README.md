@@ -51,4 +51,3 @@ SOURCE /caminho/para/sql/05_deletes.sql;
 A ordem de execução respeita dependências (tabelas são criadas antes dos INSERTs). Scripts de DELETE demonstram cuidado com integridade referencial (removendo itens/pagamentos antes de remover pedidos).
 
 ---
-Gerado automaticamente para a EP4 a partir do modelo lógico da EP3.
